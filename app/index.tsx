@@ -1,9 +1,11 @@
-import { Text, View } from "react-native";
+import { Text } from "react-native";
+
+import Screen from "../src/components/ui/Screen";
 
 export default function Home() {
   return (
-    <View className="flex-1 items-center justify-center bg-zinc-900">
-      <Text className="text-2xl font-bold text-white">Starter Ready 🚀</Text>
-    </View>
+    <Screen>
+      <Text className="text-white text-2xl font-bold">Starter Ready 🚀</Text>
+    </Screen>
   );
 }

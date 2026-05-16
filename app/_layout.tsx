@@ -2,6 +2,16 @@ import "../global.css";
 
 import { Stack } from "expo-router";
 
-export default function Layout() {
-  return <Stack />;
+import QueryProvider from "../src/providers/QueryProvider";
+
+export default function RootLayout() {
+  return (
+    <QueryProvider>
+      <Stack
+        screenOptions={{
+          headerShown: false,
+        }}
+      />
+    </QueryProvider>
+  );
 }
